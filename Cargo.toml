@@ -1,5 +1,14 @@
-[workspace]
-members = [
-    "examples/*",
-]
-resolver = "2"
+[package]
+name = "liburing-examples"
+version = "0.1.0"
+edition = "2024"
+
+[env]
+CLANG_PATH = "/usr/bin/clang-21"
+LIBCLANG_PATH = "/usr/lib/llvm-21/lib"
+
+[dependencies]
+axboe-liburing = "2.16.0"
+libc = "0.2"
+
+
